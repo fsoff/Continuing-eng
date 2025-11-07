@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Overlay MSP - Final version (English)</title>
+<style>
+.container {
+  position: relative;
+  display: inline-block;
+  font-family: 'Avenir Next', 'Avenir Next World', sans-serif;
+}
+
+.container img {
+  display: block;
+  width: 1200px;
+  height: auto;
+}
+
+.hotspot {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transform: translate(-40px, -40px);
+}
+
+.tooltip {
+  display: none;
+  position: absolute;
+  max-width: 280px;
+  background-color: #6c8cc4;
+  color: white;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  z-index: 10;
+}
+
+.hotspot:hover + .tooltip {
+  display: block;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <img src="Continuing-eng.png" alt="MSP Implementation Process">
+
+  <!-- 1 -->
+  <button class="hotspot" style="top: 203px; left: 164px;"></button>
+  <div class="tooltip" style="top: 243px; left: 164px;">
+    <strong>1. Monitoring of Plan implementation</strong><br>
+    A.1 Updating and further developing the “Portale del Mare”, including the connection with EMODnet Human Activities.<br>
+    A.2 Launching and implementing the monitoring process of Plan implementation.<br>
+    A.3 Analysing requests for preliminary verification or initiation of Plan revision submitted by public administrations or public/private stakeholders.
+  </div>
+
+  <!-- 2 -->
+  <button class="hotspot" style="top: 161px; left: 318px;"></button>
+  <div class="tooltip" style="top: 201px; left: 318px;">
+    <strong>2. Integrated environmental monitoring</strong><br>
+    B.1 Establishment of the working group, and definition of operational tools and procedures.<br>
+    B.2 Updating environmental context and contribution indicators.<br>
+    B.3 Reporting activities.
+  </div>
+
+  <!-- 3 -->
+  <button class="hotspot" style="top: 229px; left: 528px;"></button>
+  <div class="tooltip" style="top: 269px; left: 528px;">
+    <strong>3. Communication and periodic consultation</strong><br>
+    C.1 Management and updating of the official MSP institutional website.<br>
+    C.2 Quarterly hearings with authorities and associations.
+  </div>
+
+  <!-- 4 -->
+  <button class="hotspot" style="top: 156px; left: 689px;"></button>
+  <div class="tooltip" style="top: 196px; left: 689px;">
+    <strong>4. Sectoral and thematic in-depth analyses</strong><br>
+    D.1 Offshore wind energy within MSP.
+  </div>
+
+  <!-- 5 -->
+  <button class="hotspot" style="top: 234px; left: 871px;"></button>
+  <div class="tooltip" style="top: 274px; left: 871px;">
+    <strong>5. Coordinated development with other plans, programmes and strategies</strong><br>
+    Strengthening the coherence between MSP and other national, regional and European planning instruments (NECP, River Basin Plans, MSP, Biodiversity Strategy, etc.).<br>
+    (Action E.1)
+  </div>
+
+  <!-- 6 -->
+  <button class="hotspot" style="top: 140px; left: 1045px;"></button>
+  <div class="tooltip" style="top: 140px; left: 760px;">
+    <strong>6. Knowledge and methodological insights</strong><br>
+    Activities to update and expand existing datasets, develop more effective indicators, and support the refinement of use vocations and planning choices.<br>
+    (Actions F.1–F.2)
+  </div>
+
+  <!-- 7 -->
+  <button class="hotspot" style="top: 318px; left: 1094px;"></button>
+  <div class="tooltip" style="top: 318px; left: 760px;">
+    <strong>7. Cross-border cooperation</strong><br>
+    Continuation of cooperation and harmonisation processes with neighbouring countries’ plans and policies, also through international platforms and bilateral working tables.<br>
+    (Action G.1)
+  </div>
+</div>
+</body>
+</html>
